@@ -3,7 +3,7 @@
 # AI Developer Intern Technical Assignment
 
 **Total Time Allotted: 2 Hours**  
-**This test contains 3 parts. Please read carefully.**
+**This test contains 2 parts. Please read carefully.**
 
 ---
 
