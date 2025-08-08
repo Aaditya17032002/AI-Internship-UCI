@@ -130,16 +130,13 @@ Generate a JSON or plain text report summarizing the validation results.
 Create a main folder with your **full name**.
 
 Inside it, include:
-
-- `EDA/` → for Part 1  
+ 
 - `Q1/`, `Q2/`, etc. → only for the selected question from Part 2  
 - `PDFAnalyzer/` → for Part 3
 
 #### Example:
 ```
 Aditya/
-├── EDA/
-│   └── nyc_taxi_eda.ipynb
 ├── Q3/
 │   └── website_skeleton_architecture.md
 ├── PDFAnalyzer/
